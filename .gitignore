@@ -1,0 +1,6 @@
+*.npz
+NeuroTree-main/srpbs_preprocessed.npz
+__pycache__/
+*.pyc
+.venv/
+env/
